@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tópico 2</title>
+    <script type="text/javascript">
+        function myFunction() {
+            document.getElementById("Exemplo").innerHTML = "Alterado.";
+        }
+        function voltar() {
+            document.getElementById("Exemplo").innerHTML = "Inicio...";
+        }
+    </script>
+</head>
+
+<body>
+    <h2>javascript criado no haed</h2>
+    <p id="exemplo">Inicio...</p>
+    <button type="button" onclick="myFunction()">Clique aqui</button>
+    <br><br>
+    <button type="button" onclick="voltar()">Voltar texto</button>
+</body>
+</html>
